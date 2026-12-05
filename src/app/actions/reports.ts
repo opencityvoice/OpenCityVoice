@@ -33,7 +33,7 @@ export async function toggleVote(reportId: string, path: string) {
 const commentSchema = z
   .object({
     reportId: z.uuid(),
-    body: z.string().trim().max(2000),
+    body: z.string().trim().max(10000),
     photos: z.array(z.string().max(300)).max(3).default([]),
     parentId: z.uuid().optional(),
   })

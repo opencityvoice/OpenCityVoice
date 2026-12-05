@@ -127,7 +127,7 @@ function CommentForm({ reportId, path, userId, parentId, onDone }: FormProps) {
         value={body}
         onChange={(e) => setBody(e.target.value)}
         placeholder={parentId ? t("replyPlaceholder") : t("commentPlaceholder")}
-        maxLength={2000}
+        maxLength={10000}
         rows={parentId ? 2 : 3}
         aria-label={parentId ? t("reply") : t("addComment")}
         autoFocus={Boolean(parentId)}
